@@ -9,11 +9,18 @@
 #+latex_header_extra: \newcommand{\phone}{248-250-3241}
 
 * Experience
-{{{experience-start(Software Engineer - Infotainment Systems *|* Ford Motor Company,March 2024 -- Present)}}}
-- Diagnosing performance issues in Android-based infotainment systems, including crashes, black screens, and unresponsive apps.
-- Developing tools for automating log collection, initial triaging, and report generation.
-- Implementing algorithms to dynamically estimate vehicle parameters for energy based vehicle routing.
-- Building data analysis platform to continuously improve algorithms based on new drive data.
+{{{experience-start(Android Framework Engineer *|* Flock Safety,September 2026 -- Present)}}}
+- Diagnosed and fixed ADSP crashes on specific hardware revision and prevented some devices from sending images.
+- Resolved device authentication issues affecting communication with backend services.
+- Wrote a kernel driver to query and expose MMC health data and built MMC and GPU device health dashboards from collected device data.
+- Patched security issues in applications and backend services.
+{{{experience-end}}}
+
+{{{experience-start(Software Engineer - Infotainment Systems *|* Ford Motor Company,March 2024 -- September 2026)}}}
+- Diagnosed performance issues in Android-based infotainment systems, including crashes, black screens, and unresponsive apps.
+- Developed tools for automating log collection, initial triaging, and report generation.
+- Implemented algorithms to dynamically estimate vehicle parameters for energy based vehicle routing.
+- Built data analysis platform to continuously improve algorithms based on new drive data.
 {{{experience-end}}}
 
 {{{experience-start(Research Engineer - Sensors and Algorithms *|* Ford Motor Company,July 2023 -- March 2024)}}}
@@ -32,13 +39,6 @@
 - Created a bespoke energy-optimized routing algorithm for real-world Ford service applications capable of running on neuromorphic hardware.
 - Built and deployed a cloud service on GCP for a quantum inspired energy-optimized routing algorithm, including architecture design, CI/CD pipelines, backend, and frontend integration.
 - Benchmarked accuracy, efficiency, and performance across neuromorphic, classical, and quantum computing paradigms.
-{{{experience-end}}}
-
-{{{experience-start(Research Intern - IoT *|* Ford Motor Company,May 2021 -- July 2021)}}}
-- Built a proof-of-concept IoT microservice to connect our cloud to smart garage door openers and deployed using OpenShift.
-- Designed cloud-to-vehicle architecture enabling modular integration for upfitters to securely add functionality to fleet vehicles.
-- Developed an IoT library for secure vehicle to cloud communication
-- Wrote intrusion detection camera module using a Raspberry Pi as proof of concept upfitter module.
 {{{experience-end}}}
 
 * Education
@@ -63,8 +63,8 @@
 #+attr_latex: :options {2}
 #+begin_multicols
 - *Languages:* Python, Rust, C, Bash, JavaScript
-- *Systems & Hardware:* FPGA development, microcontroller programming (Arduino, Raspberry Pi, ARM Cortex-M), embedded systems
-- *Software & Tools:* Docker, Kubernetes, ROS, GitHub Actions, GCP
+- *Systems & Hardware:* FPGA development, microcontroller programming, embedded systems
+- *Software & Tools:* Docker, Kubernetes, CI, GCP
 - *Specialties:* Machine learning, data mining, computer vision, algorithms, debugging complex systems
 #+end_multicols
 
