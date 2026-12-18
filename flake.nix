@@ -11,13 +11,9 @@
       ];
       tex =
         pkgs:
-        (pkgs.texlive.combine {
-          inherit (pkgs.texlive)
-            # core
-            scheme-medium
+        pkgs.texliveMedium.withPackages (
+          ps: with ps; [
             xetex
-
-            # packages
             academicons
             arydshln
             enumitem
@@ -26,8 +22,8 @@
             multirow
             paracol
             titlesec
-            ;
-        });
+          ]
+        );
       mkshell =
         system:
         let

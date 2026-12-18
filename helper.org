@@ -1,5 +1,5 @@
 #+latex_class: resume
-#+options: toc:nil num:nil author:nil email:nil
+#+options: toc:nil num:nil author:t email:nil
 
 #+latex_header: \newcolumntype{C}{>{\centering\arraybackslash}X}
 #+latex_header: \newlength{\fullcollw}
