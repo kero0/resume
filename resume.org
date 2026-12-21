@@ -12,7 +12,8 @@
 {{{experience-start(Android Framework Engineer *|* Flock Safety,September 2026 -- Present)}}}
 - Diagnosed and fixed ADSP issues that caused crashes on specific hardware revision and prevented some devices from sending images.
 - Resolved device-authentication issues affecting communication with backend services.
-- Collected MMC wear and GPU metrics, and built dashboards to monitor device performance and health.
+- Wrote a kernel driver to query MMC wear and expose it via sysfs.
+- Built MMC and GPU device health dashboards.
 - Patched security issues in applications and backend services.
 {{{experience-end}}}
 
